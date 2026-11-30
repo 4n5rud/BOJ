@@ -1,0 +1,16 @@
+{
+  "attemptNumber": 2,
+  "executionTimeMs": 2,
+  "language": "rust",
+  "memoryKb": 3240,
+  "problemId": 10869,
+  "problemTitle": "사칙연산",
+  "problemUrl": "https://www.acmicpc.net/problem/10869",
+  "rawVerdict": "맞았습니다!!",
+  "schemaVersion": 1,
+  "sourceFile": "main.rs",
+  "sourceHash": "sha256:00d17ba8cf6916096aaf49a29c96abc6819c3917d4296b3af17df1a5229dd822",
+  "submissionId": "105318008",
+  "submittedAt": "2026-11-30T05:34:12.000Z",
+  "verdict": "ACCEPTED"
+}
